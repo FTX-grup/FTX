@@ -1,4 +1,8 @@
 <p align="center">
+  <strong><a href="README.md">Русский</a></strong> | <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
   <img src="assets/readme/ftx-logo.png" alt="Логотип FTX" width="152">
 </p>
 <h1 align="center">FTX</h1>
