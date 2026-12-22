@@ -1,0 +1,12 @@
+{
+  "language": "ru",
+  "nickname": "Player",
+  "account_mode": "offline",
+  "last_version": "",
+  "show_snapshots": false,
+  "show_installed_only": false,
+  "java_mode": "auto",
+  "java_path": "",
+  "profiles": {},
+  "ram_auto": true
+}

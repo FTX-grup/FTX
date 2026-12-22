@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+/.pytest_cache/
+/minecraft_data/
+/modpacks/
+/config/config.json
+/config/config-*.bak
+/ftx.log*
