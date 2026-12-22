@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">Русский</a> | <strong><a href="README.en.md">English</a></strong>
+  <strong><a href="README.md">English</a></strong> | <a href="README.ru.md">Русский</a>
 </p>
 
 <p align="center">
