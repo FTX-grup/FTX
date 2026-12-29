@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "product": "FTX",
+  "version": "0.1.0",
+  "file": "ftx.exe",
+  "size_bytes": 15859712,
+  "sha256": "C5D46848EFE1AE7A745BD47FCFCC50AB9D9B060E57187AD75227A86018DAD8EF",
+  "build": {
+    "target": "x86_64-pc-windows-msvc",
+    "profile": "release",
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+    "windows_sdk": "10.0.26100.0",
+    "msvc": "14.44.35207",
+    "locked": true,
+    "offline": true,
+    "jobs": 4,
+    "cargo_lock_sha256": "7CFE8C3AC2F3BEEAA8E818DF8845CC0A5BA81B18077F3F865370005395D27066",
+    "path_remap": true,
+    "linker_reproducible": true
+  }
+}
