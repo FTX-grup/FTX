@@ -1,6 +1,6 @@
-<h1 align="center">FTX</h1>
+<p align="center"><a href="README.md">Русский</a> | English</p>
 
-[Русский](README.md) | English
+<h1 align="center">FTX</h1>
 
 <p align="center">
   <img src="assets/logo.png" alt="FTX logo" width="96">
