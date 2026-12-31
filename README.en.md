@@ -10,7 +10,13 @@
   <strong>A native Minecraft Java Edition launcher for Windows.</strong>
 </p>
 
+**Your game. Nothing extra.**
+
+FTX simplifies launching and setting up Minecraft, so nothing distracts you from the game itself.
+
 FTX brings Minecraft version installation, modpack management, and game launching together in one application. The launcher is written in Rust and has its own graphical interface.
+
+I am the sole developer and primary maintainer of FTX. I plan to use Codex to expand automated test coverage, investigate and fix bugs, and improve release validation.
 
 ## Main screen
 
