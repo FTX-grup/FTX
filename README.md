@@ -1,5 +1,7 @@
 <h1 align="center">FTX</h1>
 
+Русский | [English](README.en.md)
+
 <p align="center">
   <img src="assets/logo.png" alt="Логотип FTX" width="96">
 </p>
